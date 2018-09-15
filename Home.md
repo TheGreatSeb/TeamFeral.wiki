@@ -1,1 +1,5 @@
-Welcome to the TeamFeral wiki!
+# Games Supported:
+
+* Overwatch
+* Fortnite
+* Rust
